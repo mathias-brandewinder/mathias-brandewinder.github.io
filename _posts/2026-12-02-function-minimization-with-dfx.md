@@ -12,10 +12,10 @@ time for gifts, and the yearly return of the [F# Advent Calendar][1]! Thank you
 [Sergey Tihon][10] for organizing this once again.  
 
 Santa was good to me, with a very nice early surprise: the release of [dfx][2]. 
-dfx, an F# automatic differentiation library, did not appear in a vacuum: it is  
+dfx, an F# automatic differentiation library, did not appear in a vacuum: it is 
 the continuation of [DiffSharp][3], the wonderful work of Dr. Atılım Güneş 
 Baydin. As such, it uses the same core concepts as DiffSharp, making it easy to 
-pick up if you are familiar with DiffSharp, but brings renewed energy into the 
+pick up if you are familiar with it, but brings renewed energy into the 
 project, which is awesome news.  
 
 So for this F# Advent post, I figured I would take a look at dfx, from the 
@@ -36,23 +36,22 @@ differentiation.
 > Leonhard Euler
 
 The universe being most perfect is what the kids today would call a hot take by 
-Leorhard Euler. However, many interesting problems can indeed be seen through 
+Leonhard Euler. However, many interesting problems can indeed be seen through 
 the lens of minimization or maximization.  
 
 <!--more-->
 
 Function minimization is concerned with finding input values that make a given 
-function (the objective function) as small as possible, and comes in various 
-flavors. This type of problem arises in [numerous fields][5], when one is 
-interested in selecting the best solution from a set of alternatives to 
-optimize some criterion.  
+function (the objective function) as small as possible. This type of problem 
+arises in [numerous fields][5], when one is interested in selecting the best 
+solution from a set of alternatives to optimize some criterion.  
 
-In my particular case, I encounter that problem in 2 different contexts. The 
-first one is finding the optimum stategy to use resources - things like tuning 
-production equipment to maximize throughput, investing to minimize risk, and 
-the like. The second is curve-fitting - things like finding parameters for a 
-model to match predictions and observations as closely as possible, that is, 
-minimizing their distance.  
+In my particular case, I encounter that problem regularly, in 2 different 
+contexts. The first one is finding the optimum stategy to use resources - 
+things like tuning production equipment to maximize throughput, investing to 
+minimize risk, and the like. The second is curve-fitting - things like finding 
+parameters for a model to match predictions and observations as closely as 
+possible, that is, minimizing their distance.  
 
 Function minimization comes in various flavors. Depending on the type of 
 function, and the type of inputs and outputs, different algorithms may be 
@@ -219,7 +218,7 @@ of decreasing values:
 Over 10 iterations, we see the value of the function regularly decreasing. All 
 good, let's let it run longer then! Because we happen to know that the minimum 
 is `0`, we can let it run until we are close enough to `0`, say, `0.000_001`. 
-If you do so, after about 1600 iterations, you will end up with a value of 
+If you do so, after about `1600` iterations, you will end up with a value of 
 `(x = 2.997497559, y = 0.4993747175)`, reasonably close to the correct answer, 
 `(x = 3, y = 0.5)`.  
 
@@ -313,8 +312,8 @@ the very general signature for `f`, `Tensor -> Tensor`. I wish there was a way
 to annotate `step`, to clarify that what is expected is (`Vector -> Scalar`).  
 
 Stated differently, tensors everywhere is a powerful abstraction, but also 
-makes for code that is hard to decypher, and could lead to unpleasant debugging 
-time.  
+makes for code that can be hard to decypher, and could lead to unpleasant 
+debugging time.  
 
 ## Adam optimizer
 
@@ -448,7 +447,7 @@ to the correct solution. This is nice.
 First, I am delighted to see [DiffSharp][3] get re-energized via [dfx][2]! And 
 a big hat tip to Adrian Sieradski for re-igniting that project.  
 
-In spite of my conflicted feelings about tensors, I am still in awe whenever I 
+To this day, I am still in awe whenever I 
 see automatic differentiation at work. I understand conceptually why and how it 
 works, but still - calculus is something I was never really good at, so seeing 
 dfx handle fairly complicated-looking expressions and "just work" always gives 
@@ -475,8 +474,8 @@ you would need to, for instance, train a neural network. Probably something I
 will revisit in a later post.  
 
 That's where I will leave things for today! Hopefully there was something for 
-you in this post, and will perhaps motivate you to take a look at [dfx][2]! In 
-the meantime, happy holidays!  
+you in this post, and it will perhaps motivate you to take a look at [dfx][2]! In 
+the meantime, happy holidays :)  
 
 [1]: https://sergeytihon.com/2026/10/25/f-advent-calendar-in-english-2026/
 [2]: https://github.com/dfx-org/dfx
